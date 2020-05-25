@@ -1,6 +1,6 @@
 # MVP List
 
-Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
+Foxeo, a Vimeo clone, is a social media application that allows users to publicly share short videos that can be viewed and liked by other users.
 
 ###   1. Hosting on Heroku (06/01/2020)
 
