@@ -15,3 +15,16 @@
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
+
+## videos
+
+| Column name   | Data type   | Description                  |
+| ------------- | ----------- |------------------------------|
+| id            | integer     |not null, primary key         |
+| video         | string      |not null, indexed, unique     |
+| owner_id      | integer     |not null, indexed, foreign key|
+| created_at	| datetime    |not null                      |
+| updated_at	| datetime    |not null                      |
+
+* owner_id references users
+* index on owner_id
