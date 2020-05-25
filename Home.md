@@ -2,6 +2,6 @@ Welcome to the FoxeoFullstockProject wiki!
 
 # Foxeo Design Documents
 
-   * MVP list
+   * [MVP list](github.com/remm9/FoxeoFullstockProject/wiki/MVP-list)
    * Schema
 
