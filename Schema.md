@@ -29,6 +29,19 @@
 * owner_id references users
 * index on owner_id
 
+## comments 
+
+| Column name   | Data type   | Description                  |
+| ------------- | ----------- |------------------------------|
+| id            | integer     |not null, primary key         |
+| body          | string      |not null                      |
+| author_id     | integer     |not null, indexed, foreign key|
+| created_at	| datetime    |not null                      |
+| updated_at	| datetime    |not null                      |
+
+* author_id references users
+* index on author_id
+
 ## likes 
 
 | Column name   | Data type   | Description                  |
