@@ -28,3 +28,17 @@
 
 * owner_id references users
 * index on owner_id
+
+## likes 
+
+| Column name   | Data type   | Description                  |
+| ------------- | ----------- |------------------------------|
+| id            | integer     |not null, primary key         |
+| user_id       | integer     |not null, indexed, foreign key|
+| video_id      | integer     |not null, indexed, foreign key|
+| created_at	| datetime    |not null                      |
+| updated_at	| datetime    |not null                      |
+
+* user_id references users
+* video_id references video
+* index on [:video_id, :user_id], unique: true
