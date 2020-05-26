@@ -1,8 +1,8 @@
-# Postgres Database Schema
+# Schema - Database
 
 ## users
 
-| Column name    | Data type   | Description             |
+| column         | data-type   | details                 |
 | ---------------| ----------- |-------------------------|
 | id             | integer     |not null, primary key    |
 | username       | string      |not null, indexed, unique|
@@ -12,39 +12,45 @@
 | created_at	 |datetime     |not null                 |
 | updated_at	 |datetime     |not null                 |
 
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
+* index on username, has to be unique
+* index on email, has to be unique
+* index on session_token, has to be unique
 
 ## videos
 
-| Column name   | Data type   | Description                  |
-| ------------- | ----------- |------------------------------|
-| id            | integer     |not null, primary key         |
-| video         | string      |not null, indexed, unique     |
-| owner_id      | integer     |not null, indexed, foreign key|
-| created_at	| datetime    |not null                      |
-| updated_at	| datetime    |not null                      |
+| column                | data-type   | details                      |
+| --------------------- | ----------- |------------------------------|
+| id                    | integer     |not null, primary key         |
+| video's title         | string      |not null                      |
+| video's description   | text        |not null                      |
+| owner_id              | integer     |not null, indexed, foreign key|
+| created_at	        | datetime    |not null                      |
+| updated_at	        | datetime    |not null                      |
+| plays count (bonus)   | integer     |not null                      |
 
 * owner_id references users
-* index on owner_id
+* index on owner_id, has to be unique
+
 
 ## comments 
 
-| Column name   | Data type   | Description                  |
+| column        | data-type   | details                      |
 | ------------- | ----------- |------------------------------|
 | id            | integer     |not null, primary key         |
 | body          | string      |not null                      |
 | author_id     | integer     |not null, indexed, foreign key|
+| video_id      | integer     |not null, indexed, foreign key|
 | created_at	| datetime    |not null                      |
 | updated_at	| datetime    |not null                      |
 
 * author_id references users
-* index on author_id
+* video_id references video
+* index on author_id, has to be unique
+* index on video_id, has to be unique
 
 ## likes 
 
-| Column name   | Data type   | Description                  |
+| column        | data-type   | details                      |
 | ------------- | ----------- |------------------------------|
 | id            | integer     |not null, primary key         |
 | user_id       | integer     |not null, indexed, foreign key|
@@ -54,4 +60,6 @@
 
 * user_id references users
 * video_id references video
-* index on [:video_id, :user_id], unique: true
+* index on video_id, has to be unique
+* user_id, has to be unique
+* the combination of video_id and user_id has to be unique (user can't like the same video twice)
