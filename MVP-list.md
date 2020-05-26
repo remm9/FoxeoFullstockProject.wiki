@@ -1,40 +1,47 @@
 # MVP List
 
-Foxeo, a Vimeo clone, is a social media application that allows users to publicly share short videos that can be viewed and liked by other users.
+Foxeo, a Vimeo clone, is a site that allows users to upload videos, play content uploaded by other users, comment it and/or like it.
 
-###   1. Hosting on Heroku (06/01/2020)
+### 1. Hosting on Heroku (06/01/2020)
 
-### 2. New account creation, login, and guest/demo login (06/02/2020, 2 days)
+### 2. New account creation, login, and demo login (06/02/2020, 2 days)
 
-   * Users can sign up, sign in, log out
+   * Users can join, log in or log out
 
-   * Users can use a demo login to try the site
+   * Users can login as a demo user to test the site's features
 
-   * Users can't use certain features without logging in (uploading videos & liking videos)
-
-### 3. Videos (06/04/2020, 2 days)
+   * Logged out or demo users will not be able to upload videos, comment or like them
   
-   * Logged in users can upload, delete or edit their videos
+
+### 3. Videos (06/05/2020, 2 days)
+  
+   * Logged in users can upload, delete 
+
+   * Logged in users can add/or edit their video's description
 
    * Logged in users can view all their videos
 
-   * Logged in users can comment other users' videos
+   * Logged in users can comment/like other users' videos
 
-### 4. Likes (06/08/2020, 2 days)
+   * Demo users can play content
+
+   * Logged in users can make their videos private (password protected) (bonus)
+
+### 4. Comments (06/07/2020, 1 days)
+
+   * Logged in users can comment videos
+
+   * The the comment list is displayed bellow each video
+
+### 5. Likes (06/08/2020, 1 days)
 
    * Logged in users can 'like' videos
 
-   * The like count is displayed for each video(bonus)
-
-### 5. Dashboard and Profile (06/09/2020, 1 day)
-
-   * have a public dashboard of liked other user's videos(bonus)
-
-   * Users have a private profile of their own videos (password protected) (bonus)
+   * The like count is displayed for each video (bonus)
 
 ### 6. Search Users (06/10/2020, 1 day)
 
-   * Users can search for videos and see video's owner's profile
+   * All users can search for videos and view video's owner's profile
 
 ### 7. Production README (06/12/2020, 0.5 days)
 
