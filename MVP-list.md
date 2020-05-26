@@ -35,7 +35,7 @@ Foxeo, a Vimeo clone, is a site that allows users to upload videos, play content
 
 ### 5. Likes (06/08/2020, 1 days)
 
-   * Logged in users can 'like' videos
+   * Logged in users can like videos
 
    * The like count is displayed for each video (bonus)
 
