@@ -15,11 +15,9 @@ Foxeo, a Vimeo clone, is a site that allows users to upload videos, play content
 
 ### 3. Videos (06/05/2020, 2 days)
   
-   * Logged in users can upload, delete 
+   * Logged in users can upload, delete their videos
 
    * Logged in users can add/or edit their video's description
-
-   * Logged in users can view all their videos
 
    * Logged in users can comment/like other users' videos
 
@@ -37,7 +35,7 @@ Foxeo, a Vimeo clone, is a site that allows users to upload videos, play content
 
    * Logged in users can like videos
 
-   * The like count is displayed for each video (bonus)
+   * The like count is displayed for each video
 
 ### 6. Search Users (06/10/2020, 1 day)
 
