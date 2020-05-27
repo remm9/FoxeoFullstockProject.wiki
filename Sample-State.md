@@ -1,17 +1,17 @@
 {
   entities: {
     users: {
-      5: {
-        id: 5,
-        first_last_name: "christopher_nolan",
-        email: "supermansucks@aol.com",
-        created_video_Ids: [1, 3],        
+      3: {
+        id: 3,
+        username: "regular_fox",
+        email: "specialfox@yahoo.com",
+        created_video_Ids: [3, 8],        
       },
-      7: {
-        id: 7,
-        first_last_name: "francis_ford_coppola",
-        email: "thegodfather@aol.com",
-        created_video_Ids: [2],
+      34: {
+        id: 34,
+        first_last_name: "polar_fox",
+        email: "another_winter@gmail.com",
+        created_video_Ids: [26, 47],
           }
     },
 
@@ -75,6 +75,7 @@
         body: “So much water!”,
       }
   },
+},
   ui: {
     loading: true/false
   },
