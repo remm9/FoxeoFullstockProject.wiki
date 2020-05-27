@@ -5,132 +5,75 @@
             id: 3,
             username: "regular_fox",
             email: "specialfox@yahoo.com",
-            created_video_Ids: [3, 8],        
+            uploaded_video_ids: [4, 8],
+            liked_videos_ids: [4],
           },
           34: {
             id: 34,
             username: "polar_fox",
             email: "another_winter@gmail.com",
-            created_video_Ids: [26, 47],
+            uploaded_video_ids: [26, 47],
+            liked_videos_ids: [26, 47],
           }
         },
 
-    videos: {
-      1: {
-        id: 1,
-        title: "watery waterfalls",
-        description: "this video shows how waterfalls can be extremely watery",
-        videoUrl: "http://s3-myregion.amazonaws.com/example-myawsbucket/video_1",
-        creatorId: 5,
-      },
-      2: {
-        id: 2,
-        title: "crossing oceans of time",
-        description: "Video of me trying to cross the ocean. It took a long time",
-        videoUrl: "http://s3-myregion.amazonaws.com/example-myawsbucket/video_2",
-        creatorId: 7,
-      },
-      3: {
-        id: 3,
-        title: "Swimming in Gowanus",
-        description: "Don’t let people tell you these canals are not clean!",
-        videoUrl: "http://s3-myregion.amazonaws.com/example-myawsbucket/video_3",
-        creatorId: 5,
-      }
-    },
+        videos: {
+          4: {
+            id: 4,
+            video_title: "nice foxes",
+            video_description: "foxes are super friendly during spring months",
+            video_url: "https://www.youtube.com/watch?v=czG1KeL8Gv4",
+            owner_id: 3,
+            play_count: 29,
+          },
+          26: {
+            id: 26,
+            video_title: "fox and cheese",
+            video_description: "there is never enough of cheese",
+            video_url: "https://www.youtube.com/watch?v=Kr58nUfsKsA",
+            owner_id: 34,
+            play_count: 192
+          },
+        },
 
-    videoLikes: {
-      14: {
-        likerId: 7,
-        videoId: 1,
-      },
-      15: {
-        likerId: 7,
-        videoId: 1,
-      },
-      16: {
-        likerId: 5,
-        videoId: 3,
-      },
-	17: {
-        likerId: 5,
-        videoId: 2,
-      }
-   },
+        comments: {
+          31: {
+            user_id: 15,
+            video_id: 4,
+	    body: “What a beautiful fox.”,
+          },
+          32: {
+            author_id: 18,
+            video_id: 26,
+            body: “She sounds like my girlfriend when I run out of money!”,
+          },
+          33: {
+            author_id: 39,
+            video_id: 26,
+            body: "Me, me and only me!!!”,
+          },
+        },
+        
+        likes: {
+          12: {
+            video_id: 4,
+            liker_id: 15,
+          }, 
+          23: {
+            video_id: 26,
+            liker_id: 18,
+          },                   
+        },
 
-    videoComments: {
-      21: {
-        userId: 7,
-        videoId: 1,
-	body: “This could be the best waterfall video ever.”,
-      },
-      22: {
-        userId: 7,
-        videoId: 1,
-        body: “I THOUGHT I know what a great water video was, but then I saw this one....”,
-      },
-      23: {
-        userId: 5,
-        videoId: 3,
-        body: “So much water!”,
-      }
-  },
-},
-  ui: {
-    loading: true/false
-  },
-  errors: {
-    login: ["Incorrect email/password combination"],
-    videoForm: ["Video title and description cannot be blank. You have failed to please Swimeo."],
-  },
-  session: { currentUserId: 7 }
-}
+        ui: {
+          loading: true/false
+          modal: log in pop-up
+          modal: join in pop-up
+        },
 
-
-
-
-
-
-
-
-},
-    
-  { entities: 
-      { users: 
-
-       { 12: { id: 12, username: "jimbo", email: "jimbo@danny.com", } }, videos: { 8: { title: "jackolanterns", description: " look at them all!", videoFileUrl: "http.//exampleHostedVideoURL.com/jacko" creatorId: 16 plays: 10490 }, 6: { title: "goblins and ghosts!", description: " don't watch alone! Muahahaha", videoFileUrl: "http.//exampleHostedVideoURL.com/goblins" creatorId: 20 plays: 905994 }
-
-
-},
-    comments: {
-        19: {
-            userId: 4,
-            videoId: 6,
-            body: "OOOH, SPOOKY!"
-        }
-        20: {
-            userId: 9,
-            videoId: 6,
-            body: "my legs are shaking!"
-        }
-    },
-    likes: {
-        4: {
-            likerId: 10,
-            videoId: 6,
-        }
-        7: {
-            likerId: 20,
-            videoId: 6,
-        }
-    },
-}
-    ui: {
-        loading: true/false
-      },
-    errors: {
-    login: ["Incorrect email/password combination"],
-    videoForm: ["Video title cannot be blank"],
-    },
-    session: { currentUserId: 3 }
-}
+        errors: {
+          login: ["Incorrect email/password combination"],
+          videoForm: ["Please provide a title for your video "],
+        },
+        session: { currentUserId: 3 }
+    }
