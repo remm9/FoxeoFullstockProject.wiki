@@ -38,7 +38,7 @@
 
         comments: {
           13: {
-            user_id: 15,
+            author_id: 15,
             video_id: 4,
             body: “What a beautiful fox.”,
           },
