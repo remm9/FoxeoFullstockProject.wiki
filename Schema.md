@@ -23,6 +23,7 @@
 | id                    | integer     |not null, primary key         |
 | video's title         | string      |not null                      |
 | video's description   | text        |not null                      |
+| video's url           | string      |not null                      |
 | owner_id              | integer     |not null, indexed, foreign key|
 | created_at	        | datetime    |not null                      |
 | updated_at	        | datetime    |not null                      |
