@@ -1,7 +1,6 @@
 {  
-
-  entities: { 
-
+   entities:
+    
     users: 
 
        { 12: { id: 12, username: "jimbo", email: "jimbo@danny.com", } }, videos: { 8: { title: "jackolanterns", description: " look at them all!", videoFileUrl: "http.//exampleHostedVideoURL.com/jacko" creatorId: 16 plays: 10490 }, 6: { title: "goblins and ghosts!", description: " don't watch alone! Muahahaha", videoFileUrl: "http.//exampleHostedVideoURL.com/goblins" creatorId: 20 plays: 905994 }
