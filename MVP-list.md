@@ -25,13 +25,13 @@ Foxeo, a Vimeo clone, is a site that allows users to upload videos, play content
 
    * Logged in users can make their videos private (password protected) (bonus)
 
-### 4. Comments (06/07/2020, 1 days)
+### 4. Comments (06/07/2020, 1.5 days)
 
    * Logged in users can comment videos
 
    * The the comment list is displayed bellow each video
 
-### 5. Likes (06/08/2020, 1 days)
+### 5. Likes (06/08/2020, 1.5 days)
 
    * Logged in users can like videos
 
