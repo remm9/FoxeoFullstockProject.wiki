@@ -41,5 +41,7 @@ Foxeo, a Vimeo clone, is a site that allows users to upload videos, play content
 
    * All users can search for videos and view video's owner's profile
 
+   * Display a clickable list of search results 
+
 ### 7. Production README (06/12/2020, 0.5 days)
 
