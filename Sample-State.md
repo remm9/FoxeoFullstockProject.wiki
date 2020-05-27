@@ -37,12 +37,12 @@
         },
 
         comments: {
-          31: {
+          13: {
             user_id: 15,
             video_id: 4,
             body: “What a beautiful fox.”,
           },
-          32: {
+          18: {
             author_id: 18,
             video_id: 26,
             body: “She sounds like my girlfriend when I run out of money!”,
