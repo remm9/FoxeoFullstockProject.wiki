@@ -1,19 +1,19 @@
-{
-  entities: {
-    users: {
-      3: {
-        id: 3,
-        username: "regular_fox",
-        email: "specialfox@yahoo.com",
-        created_video_Ids: [3, 8],        
-      },
-      34: {
-        id: 34,
-        first_last_name: "polar_fox",
-        email: "another_winter@gmail.com",
-        created_video_Ids: [26, 47],
+    {
+      entities: {
+        users: {
+          3: {
+            id: 3,
+            username: "regular_fox",
+            email: "specialfox@yahoo.com",
+            created_video_Ids: [3, 8],        
+          },
+          34: {
+            id: 34,
+            username: "polar_fox",
+            email: "another_winter@gmail.com",
+            created_video_Ids: [26, 47],
           }
-    },
+        },
 
     videos: {
       1: {
