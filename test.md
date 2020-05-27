@@ -1,7 +1,7 @@
-{
-  enteties: {
-    users: {
+    {
+      enteties: {
+        users: {
  
+        },
+      },
     },
-  },
-},
