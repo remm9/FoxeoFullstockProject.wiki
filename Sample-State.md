@@ -40,7 +40,7 @@
           31: {
             user_id: 15,
             video_id: 4,
-	    body: “What a beautiful fox.”,
+            body: “What a beautiful fox.”,
           },
           32: {
             author_id: 18,
