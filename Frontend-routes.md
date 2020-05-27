@@ -5,8 +5,8 @@ The app has a splash page and a logged-in/demo section:
 ## Root
  
  * ## App
-   ### Splash page
-    * NavBar (join-in and log-in are set by using modal)
+  * ### Splash page
+    * NavBar 
     * (splash content displayed here)
   * ### Main content
     * NavBar
@@ -15,3 +15,13 @@ The app has a splash page and a logged-in/demo section:
 
 ***
 
+## Splash route
+  * / 
+    * Splash (join-in and log-in are rendered by using modal)
+
+## Main section routes
+  * /
+    * Home
+     * upload
+     * my_feed
+     * categories (bonus)
