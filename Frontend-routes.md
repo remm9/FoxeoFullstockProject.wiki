@@ -20,14 +20,33 @@ The app has a splash page and a logged-in/demo section:
     * Splash (join-in and log-in are rendered by using modal)
 
 ###  Main section routes for demo users
-  * /
-    * Home/my_feed
-      * videoIndex
-        * videoIndexItem
+  * /my_feed
+    * videoIndex
+      * videoIndexItem
 
 ###  Main section routes for logged in users
-  * /
-    * Home/users/:user_id
-      * PersonalProfile
-      * videoIndex
-        * videoIndexItem 
+  * /users/:user_id
+    * personalProfile
+    * videoIndex
+      * videoIndexItem 
+  
+  * /videos/upload
+    * videoForm
+
+  * /videos/:video_id
+    * videoShow
+
+  * /videos/:video_id/delete
+    * videoDeleteForm
+
+  * /comments/create
+    * commentForm
+
+  * /comments/:comment_id
+    * commentShow
+
+  * /likes/new
+    * likeForm
+
+  * /likes/:likes_id
+    * likeShow
