@@ -6,8 +6,8 @@
 ## API Endpoints
   
   ### users
-    * GET/api/users/:user_id - displays user personal information 
-    * POST/api/users/ - allows to join the app
+   * GET/api/users/:user_id - displays user personal information 
+   * POST/api/users/ - allows to join the app
 
   ### session 
     * GET/api/session - allows to log in
