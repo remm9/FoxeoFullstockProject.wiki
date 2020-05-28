@@ -21,16 +21,13 @@ The app has a splash page and a logged-in/demo section:
 
 ###  Main section routes for demo users
   * /
-    * Home
-      * view 
-        * videoIndex
-          * videoIndexItem
+    * Home/my_feed
+      * videoIndex
+        * videoIndexItem
 
 ###  Main section routes for logged in users
   * /
-    * Home
-      * users
-        * userId
-      * view 
-        * videoIndex
-          * videoIndexItem 
+    * Home/users/:user_id
+      * PersonalProfile
+      * videoIndex
+        * videoIndexItem 
