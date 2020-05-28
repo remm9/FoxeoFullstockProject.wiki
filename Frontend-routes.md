@@ -36,8 +36,8 @@ The app has a splash page and a logged-in/demo section:
   * /videos/:video_id
     * videoShow
 
-  * /videos/:video_id/delete
-    * videoDeleteForm
+  * /videos/:video_id/update
+    * videoPatch
 
   * /comments/create
     * commentForm
