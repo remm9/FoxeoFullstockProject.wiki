@@ -1,7 +1,6 @@
-## Backend routes
-***
+# Backend routes
 
-###  HTML 
+##  HTML 
   * GET / StaticPagesController#root
 
 ## API Endpoints
