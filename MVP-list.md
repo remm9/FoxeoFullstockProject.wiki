@@ -8,7 +8,7 @@ Foxeo, a Vimeo clone, is a site that allows users to upload videos, play content
 
    * Users can join, log in or log out
 
-   * Users can login as a demo user to test the site's features
+   * Demo users can access the site to test it's features
 
    * Logged out users will not be able to upload videos, comment or like them
   
