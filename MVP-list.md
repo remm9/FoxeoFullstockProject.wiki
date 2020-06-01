@@ -4,13 +4,13 @@ Foxeo, a Vimeo clone, is a site that allows users to upload videos, play content
 
 ### 1. Hosting on Heroku (06/01/2020)
 
-### 2. New account creation, login, and demo login (06/02/2020, 2 days)
+### 2. New account creation, login (06/02/2020, 2 days)
 
    * Users can join, log in or log out
 
    * Users can login as a demo user to test the site's features
 
-   * Logged out or demo users will not be able to upload videos, comment or like them
+   * Logged out users will not be able to upload videos, comment or like them
   
 
 ### 3. Videos (06/05/2020, 2 days)
@@ -21,7 +21,7 @@ Foxeo, a Vimeo clone, is a site that allows users to upload videos, play content
 
    * Logged in users can comment/like other users' videos
 
-   * Demo users can play content
+   * All users can play content
 
    * Logged in users can make their videos private (password protected) (bonus)
 
