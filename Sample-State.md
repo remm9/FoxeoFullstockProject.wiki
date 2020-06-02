@@ -25,6 +25,7 @@
             video_url: "https://www.youtube.com/watch?v=czG1KeL8Gv4",
             owner_id: 3,
             play_count: 29,
+            likes: 12
           },
           26: {
             id: 26,
@@ -32,7 +33,8 @@
             video_description: "there is never enough of cheese",
             video_url: "https://www.youtube.com/watch?v=Kr58nUfsKsA",
             owner_id: 34,
-            play_count: 192
+            play_count: 192,
+            likes: 23
           },
         },
 
@@ -52,17 +54,6 @@
             video_id: 26,
             body: "Me, me and only me!!!”,
           },
-        },
-        
-        likes: {
-          12: {
-            video_id: 4,
-            liker_id: 15,
-          }, 
-          23: {
-            video_id: 26,
-            liker_id: 18,
-          },                   
         },
 
         ui: {
