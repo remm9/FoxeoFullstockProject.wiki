@@ -47,6 +47,3 @@ The app has a splash page and a logged-in/demo section:
 
   * /likes/new
     * likeForm
-
-  * /likes/:likes_id
-    * likeShow
