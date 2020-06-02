@@ -23,15 +23,18 @@
 | id                    | integer     |not null, primary key         |
 | video's title         | string      |not null                      |
 | video's description   | text        |not null                      |
-| video's url           | string      |not null                      |
 | owner_id              | integer     |not null, indexed, foreign key|
 | created_at	        | datetime    |not null                      |
 | updated_at	        | datetime    |not null                      |
-| plays count (bonus)   | integer     |not null                      |
 
 * owner_id references users
 * index on owner_id, has to be unique
 
+## plays (bonus)
+
+| id            | integer     |not null                      |
+| user_id       | integer     |not null                      |
+| video_id      | integer     |not null                      |
 
 ## comments 
 
