@@ -31,10 +31,11 @@
 * index on owner_id, has to be unique
 
 ## plays (bonus)
-
-| id            | integer     |not null                      |
-| user_id       | integer     |not null                      |
-| video_id      | integer     |not null                      |
+| column                | data-type   | details                      |
+| --------------------- | ----------- |------------------------------|
+| id                    | integer     |not null                      |
+| user_id               | integer     |not null                      |
+| video_id              | integer     |not null                      |
 
 ## comments 
 
