@@ -14,7 +14,7 @@
     * DELETE/api/session - allows to log out
 
   ### videos 
-    * GET/api/videos - returns all videos
+    * GET/api/videos - returns last 10 videos
     * POST/api/videos - creates new video
     * GET/api/videos/:video_id - returns a video with the specified id
     * PATCH/api/videos/:video_id - edits a video with the specified id
