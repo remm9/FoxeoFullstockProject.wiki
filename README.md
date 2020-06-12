@@ -28,5 +28,9 @@
 
 <img width="897" alt="Screen Shot 2020-06-12 at 11 15 39" src="https://user-images.githubusercontent.com/59717705/84518098-2d1e6b80-ac9e-11ea-8a92-bd754e100687.png">
 
+### Future updates
+  * Comments
+  * Likes
+  * Search
 
 
