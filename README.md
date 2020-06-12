@@ -22,16 +22,8 @@
   * React/Redux
   * HTML video
 
-### Autoplay/mute issue
-
-  As of 2018 Google Chrome do not allow autoplay on videos with sound which can be read about here [autoplay-policy-changes](https://developers.google.com/web/updates/2017/09/autoplay-policy-changes). In order to remedy this situation the following code was implemented:
-
-<img width="897" alt="Screen Shot 2020-06-12 at 11 15 39" src="https://user-images.githubusercontent.com/59717705/84518098-2d1e6b80-ac9e-11ea-8a92-bd754e100687.png">
-
-### System 
-
-   ### dependencies
-     "@babel/core": "^7.10.2",
+  ### system dependencies
+    "@babel/core": "^7.10.2",
     "@babel/preset-env": "^7.10.2",
     "@babel/preset-react": "^7.10.1",
     "babel-loader": "^8.1.0",
@@ -45,6 +37,13 @@
     "redux-thunk": "^2.3.0",
     "webpack": "^4.43.0",
     "webpack-cli": "^3.3.11"
+
+### Autoplay/mute issue
+
+  As of 2018 Google Chrome do not allow autoplay on videos with sound which can be read about here [autoplay-policy-changes](https://developers.google.com/web/updates/2017/09/autoplay-policy-changes). In order to remedy this situation the following code was implemented:
+
+<img width="897" alt="Screen Shot 2020-06-12 at 11 15 39" src="https://user-images.githubusercontent.com/59717705/84518098-2d1e6b80-ac9e-11ea-8a92-bd754e100687.png">
+
 
 ### Future updates
 
