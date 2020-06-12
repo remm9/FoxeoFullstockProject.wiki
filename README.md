@@ -19,29 +19,11 @@
 
 ### Technology
 
-  * Database: 
-    PostgreSQL 12
-
+  * PostgreSQL 12
   * Ruby/Rails
-    ruby --version => ruby 2.5.1
-    rails -v => Rails 5.2.4.2
-
   * Node
-    node -v => v10.13.0
-
   * React/Redux
-    react: ^16.13.1
-    redux: ^4.0.5
-    webpack: ^4.43.0
-
   * HTML video
-
-  * Additional gems:
-    
-   gem 'annotate'
-   gem 'bcrypt', '~> 3.1.7'
-   gem "websocket-extensions", ">= 0.1.5"
-   gem "aws-sdk-s3"
 
 ### Autoplay/mute issue
 
